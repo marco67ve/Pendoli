@@ -1,0 +1,52 @@
+PENDOLO.DOC
+-------------------------------
+
+DESCRIZIONE
+
+Questo programma calcola il periodo di oscillazione di un pendolo fisico
+anche per oscillazioni ampie dove la formula classica non Š pi— valida
+e simula la traiettoria della sfera se questa si stacchasse dal gancio nel
+punto pi— basso.
+
+--------------------------------------
+
+INPUT RICHIESTI
+
+- Lunghezza della corda (in metri), ad esempio: 1
+- Angolo iniziale (in gradi), ad esempio: 45
+
+--------------------------------------
+
+SEZIONI DEL PROGRAMMA:
+
+1. CALCOLO DEL PERIODO DI OSCILLAZIONE:
+   - Calcolo del periodo realistico T usando l'integrale ellittico
+   - Calcolo del periodo semplificato T0 = 2ãû(L/g)
+   - Errore percentuale tra T e T0
+
+2. SIMULAZIONE DI DISTACCO E TRAIETTORIA:
+   Si ipotizza che la sfera si stacchi dal gancio nel punto pi— basso.
+   Vengono calcolati:
+
+   - ëh : dislivello tra posizione inclinata e verticale (in metri)
+   - v  : velocit… orizzontale iniziale (in m/s)
+   - t  : tempo per toccare terra (in secondi)
+   - x  : distanza orizzontale percorsa prima di cadere (in metri)
+
+   Le formule utilizzate sono:
+
+      v = û(2 * g * ëh)
+
+      t = û(2 * h / g)
+
+      x = v * t
+
+--------------------------------------
+
+NOTE TECNICHE
+
+- Le funzioni trigonometriche richiedono radianti
+- L'approssimazione dell'integrale ellittico Š valida per angoli fino a 90ø
+- I calcoli sono eseguiti in doppia precisione.
+
+--------------------------------------
